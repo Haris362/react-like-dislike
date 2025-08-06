@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-like-dislike/static/css/main.c331b838.css",
+    "main.js": "/react-like-dislike/static/js/main.236dba46.js",
+    "static/js/453.69c8dc0e.chunk.js": "/react-like-dislike/static/js/453.69c8dc0e.chunk.js",
+    "index.html": "/react-like-dislike/index.html",
+    "main.c331b838.css.map": "/react-like-dislike/static/css/main.c331b838.css.map",
+    "main.236dba46.js.map": "/react-like-dislike/static/js/main.236dba46.js.map",
+    "453.69c8dc0e.chunk.js.map": "/react-like-dislike/static/js/453.69c8dc0e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c331b838.css",
+    "static/js/main.236dba46.js"
+  ]
+}
